@@ -9,7 +9,7 @@
 # (AZURE_CLIENT_ID, AZURE_CLIENT_SECRET, AZURE_TENANT_ID),
 # managed identity, or Azure CLI (az login).
 #
-# Provider docs: https://github.com/doctena-org/octorules-azure
+# Provider docs: https://github.com/doctena/octorules-azure
 
 providers:
   # --- Single WAF type (simple) ---

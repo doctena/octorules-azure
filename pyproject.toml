@@ -42,9 +42,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/doctena-org/octorules-azure"
-Repository = "https://github.com/doctena-org/octorules-azure"
-Issues = "https://github.com/doctena-org/octorules-azure/issues"
+Homepage = "https://github.com/doctena/octorules-azure"
+Repository = "https://github.com/doctena/octorules-azure"
+Issues = "https://github.com/doctena/octorules-azure/issues"
 
 [project.entry-points."octorules.providers"]
 azure = "octorules_azure:AzureWafProvider"

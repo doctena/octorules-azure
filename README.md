@@ -1,6 +1,6 @@
 # octorules-azure
 
-Azure WAF provider for [octorules](https://github.com/doctena-org/octorules) — manages Azure Web Application Firewall custom rules as YAML.
+Azure WAF provider for [octorules](https://github.com/doctena/octorules) — manages Azure Web Application Firewall custom rules as YAML.
 
 Supports both **Azure Front Door WAF** (Premium/Standard) and **Application Gateway WAF** (WAF_v2) through a unified interface. Users write the same YAML regardless of which WAF type is deployed.
 
